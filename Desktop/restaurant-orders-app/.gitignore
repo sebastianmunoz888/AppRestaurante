@@ -1,0 +1,50 @@
+# Dependencias
+node_modules/
+package-lock.json
+
+# Archivos de datos
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Reportes generados
+*.xlsx
+*.xls
+
+# Archivos de build
+dist/
+out/
+build/
+*.exe
+*.dmg
+*.AppImage
+*.deb
+*.rpm
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporales
+tmp/
+temp/
+.cache/
+
+# Configuración local
+.env
+.env.local
